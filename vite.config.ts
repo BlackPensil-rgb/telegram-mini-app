@@ -15,7 +15,7 @@ const _plugins = [
 ];
 
 export default defineConfig({
-  base: "/coin-go/",
+  base: "./",
   plugins: _plugins,
   publicDir: "./public",
   server: {
